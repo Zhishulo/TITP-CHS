@@ -11,7 +11,7 @@
 | | |
 | --- | --- |
 | 覆盖 | 全部对话 / 事件 / 文档 / 法案 / 界面，24,312 条唯一译文（约 107 万汉字） |
-| 许可 | 自有代码 MIT；字体 SIL OFL 1.1；BepInEx LGPL-2.1 —— 见 [THIRD_PARTY.md](THIRD_PARTY.md) |
+| 许可 | 自有代码 MIT + NO CLAUDE（MITNC-1.0）；字体 SIL OFL 1.1；BepInEx LGPL-2.1 —— 见 [THIRD_PARTY.md](THIRD_PARTY.md) |
 | 承诺 | 完全免费、禁止售卖、不含任何游戏原始资源、可一键还原 |
 | 致官方 | 译文与工具链无偿提供给 SuperPAC / THQ Nordic —— 见 [docs/OFFICIAL_SUBMISSION.md](docs/OFFICIAL_SUBMISSION.md) |
 
@@ -86,7 +86,7 @@ TITP-CHS\
 │  └─ fonts\sub-Regular.ttf     Noto Sans SC 子集（SIL OFL 1.1）
 │     fonts\OFL.txt             字体许可证（必须随包分发）
 ├─ bepinex\                     BepInEx 5.4.22 x64（LGPL-2.1，取自官方发布包）
-├─ plugins\TITPFontFix.dll      汉化字体/界面插件（自研，MIT）
+├─ plugins\TITPFontFix.dll      汉化字体/界面插件（自研，MITNC-1.0）
 └─ docs\
    ├─ OFFICIAL_SUBMISSION.md    给开发者的说明材料
    ├─ TERMINOLOGY.md            术语表与翻译口径
@@ -149,6 +149,6 @@ BepInEx 属于常见的 Unity 游戏 mod 框架，本游戏没有反作弊；成
 
 - 本项目仅分发**译文数据、字体与插件**，不包含任何游戏原始资源。
 - 字体：Noto Sans SC（Google，SIL OFL 1.1）—— 见 `data\fonts\OFL.txt`。
-- BepInEx：LGPL-2.1。插件 `TITPFontFix`：MIT。
+- BepInEx：LGPL-2.1。插件 `TITPFontFix`：MITNC-1.0。
 - 《This Is the President》版权归 MyMottoMe 所有；本项目为无偿粉丝汉化，请支持正版。
   若开发者愿意官方采纳本译文，我们可无偿提供全部译文数据（见 `docs\OFFICIAL_SUBMISSION.md`）。

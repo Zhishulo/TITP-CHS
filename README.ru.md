@@ -18,7 +18,7 @@
 | | |
 | --- | --- |
 | Охват | Все диалоги, события, документы, законопроекты и интерфейс — 24 312 уникальных строк (~1,07 млн иероглифов) |
-| Лицензии | Собственный код — MIT; шрифт — SIL OFL 1.1; BepInEx — LGPL-2.1, см. [THIRD_PARTY.md](THIRD_PARTY.md) |
+| Лицензии | Собственный код — MIT + NO CLAUDE (MITNC-1.0); шрифт — SIL OFL 1.1; BepInEx — LGPL-2.1, см. [THIRD_PARTY.md](THIRD_PARTY.md) |
 | Обещание | Полностью бесплатно, продажа запрещена, оригинальных ресурсов игры в архиве нет, откат в один клик |
 | Правообладателям | Текст и инструменты безвозмездно передаются SuperPAC / THQ Nordic — см. [docs/OFFICIAL_SUBMISSION.md](docs/OFFICIAL_SUBMISSION.md) |
 
@@ -94,7 +94,7 @@ TITP-CHS\
 │  └─ fonts\sub-Regular.ttf     подмножество Noto Sans SC (SIL OFL 1.1)
 │     fonts\OFL.txt             лицензия шрифта (обязательна к распространению)
 ├─ bepinex\                     BepInEx 5.4.22 x64 (LGPL-2.1, из официального релиза)
-├─ plugins\TITPFontFix.dll      плагин шрифта/интерфейса (собственная разработка, MIT)
+├─ plugins\TITPFontFix.dll      плагин шрифта/интерфейса (собственная разработка, MITNC-1.0)
 └─ docs\
    ├─ OFFICIAL_SUBMISSION.md    материалы для разработчика
    ├─ TERMINOLOGY.md            глоссарий и правила перевода
@@ -164,7 +164,7 @@ BepInEx — обычный фреймворк для модов Unity, анти�
 
 - Проект распространяет **только данные перевода, подмножество шрифта и плагин** — оригинальных ресурсов игры здесь нет.
 - Шрифт: Noto Sans SC (Google, SIL OFL 1.1) — см. `data\fonts\OFL.txt`.
-- BepInEx: LGPL-2.1. Плагин `TITPFontFix`: MIT.
+- BepInEx: LGPL-2.1. Плагин `TITPFontFix`: MITNC-1.0.
 - *This Is the President* © MyMottoMe. Это бесплатная фанатская локализация; пожалуйста, покупайте игру.
   Если разработчики захотят принять перевод официально, все текстовые данные будут переданы безвозмездно
   (см. `docs\OFFICIAL_SUBMISSION.md`).

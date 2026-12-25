@@ -33,7 +33,7 @@ I am writing about something our small group of players has built, and we would 
 1. **No payment, no royalties, no conditions.** We are not selling it and never will. We are not asking for credits, though you are welcome to mention the community if you wish.
 2. **You may use it however you like** — ship it as an official Simplified Chinese language option, include it in a patch, or simply keep it in your archive. We assign whatever rights we hold in the translation text to MyMottoMe, and we are happy to release it under CC0 / public domain if that is easier for your legal team.
 3. **We can deliver it in whatever format suits you.** The data is currently plain JSON keyed by the English source string; we can also produce CSV, a Unity `TextAsset` set, or per-scene tables — whatever your pipeline prefers.
-4. **We can hand over the tooling as well** (MIT-licensed injection script and the font plug-in source), or simply hand over the finished data and step back.
+4. **We can hand over the tooling as well** (MITNC-1.0-licensed injection script and the font plug-in source), or simply hand over the finished data and step back.
 
 **Two smaller things that may be useful to you.** While translating we kept a list of source-text issues in the English build: leftover Russian/German strings that display to English players, several typos, and two placeholders that never get replaced. They are listed in the attached `OFFICIAL_SUBMISSION.md`, section 5. Feel free to use that list even if you decide against the localization.
 
@@ -49,7 +49,7 @@ Option (b) is what we will do by default if we do not hear back, but we would mu
 
 - release page (ZIP, 28 MB, with SHA-256): https://github.com/Zhishulo/TITP-CHS/releases/tag/v1.0.1
 - direct download: https://github.com/Zhishulo/TITP-CHS/releases/download/v1.0.1/TITP-CHS-v1.0.1.zip
-- source, translation data and tooling (MIT / CC0): https://github.com/Zhishulo/TITP-CHS
+- source, translation data and tooling (code: MITNC-1.0; translation data: CC0 offered to the rights holders): https://github.com/Zhishulo/TITP-CHS
 
 If you would prefer it not to be public while you consider option (a), tell us and we will make the repository private or take it down the same day.
 
@@ -101,7 +101,7 @@ With respect,
 1. **不要报酬、不要版税、不要条件**，也不会拿去卖；署名可有可无。
 2. 你们可以**随意使用**：作为官方简体中文、做成补丁、或只是存档。译文相关权利让渡给 MyMottoMe；如法务更方便，也可按 CC0 / 公有领域发布。
 3. 数据现在是「英文原文 → 中文」的 JSON，也可以出 CSV、Unity TextAsset 或按场景拆表，随你们管线。
-4. 工具链（MIT 许可的注入脚本、插件源码）也可以一并交出，或只交成品数据、我们退出。
+4. 工具链（MITNC-1.0 许可的注入脚本、插件源码）也可以一并交出，或只交成品数据、我们退出。
 
 另外：翻译过程中我们整理了一份**英文版原文问题清单**（残留俄德文、拼写错误、两个永不替换的占位符），见附件 `OFFICIAL_SUBMISSION.md` 第 5 节，即便你们不采用汉化也可以直接拿去修。
 

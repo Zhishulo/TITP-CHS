@@ -9,7 +9,7 @@
 | **Python embeddable runtime** | 3.13.7 | PSF License | 发布包内 `runtime\python\`（仅发布包，不含在本仓库） | https://www.python.org/ |
 | **UnityPy** | 1.25.4 | MIT | `patch.py` 读写 Unity 资源（仅发布包 `runtime\` 内，仓库不含） | https://github.com/K0lb3/UnityPy |
 
-本仓库自有代码（`patch.py`、`plugin/TITPFontFix.cs`、`tools/*.py`）为 **MIT**，见 `LICENSE`。
+本仓库自有代码（`patch.py`、`plugin/TITPFontFix.cs`、`tools/*.py`）为 **MIT + NO CLAUDE License（MITNC-1.0）**，见 `LICENSE`。
 译文数据（`data/zh/*.json`、`data/ui_extra.tsv`）无偿提供给游戏权利方，见 `LICENSE` 末尾与 `docs/OFFICIAL_SUBMISSION.md`。
 
 ## 免责声明

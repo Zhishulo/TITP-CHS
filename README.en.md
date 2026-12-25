@@ -16,7 +16,7 @@ in `data/`. The document below is the same one shipped inside the ZIP.
 | | |
 | --- | --- |
 | Coverage | Every dialogue line, event, document, bill and menu — 24,312 unique entries (~1.07 million Chinese characters) |
-| License | Own code MIT; font SIL OFL 1.1; BepInEx LGPL-2.1 — see [THIRD_PARTY.md](THIRD_PARTY.md) |
+| License | Own code MIT + NO CLAUDE (MITNC-1.0); font SIL OFL 1.1; BepInEx LGPL-2.1 — see [THIRD_PARTY.md](THIRD_PARTY.md) |
 | Promise | Completely free, never sold, contains no original game assets, one-click restore |
 | For the rights holders | Text and tool chain offered free of charge to SuperPAC / THQ Nordic — see [docs/OFFICIAL_SUBMISSION.md](docs/OFFICIAL_SUBMISSION.md) |
 
@@ -92,7 +92,7 @@ TITP-CHS\
 │  └─ fonts\sub-Regular.ttf     Noto Sans SC subset (SIL OFL 1.1)
 │     fonts\OFL.txt             font license (must be redistributed with the pack)
 ├─ bepinex\                     BepInEx 5.4.22 x64 (LGPL-2.1, taken from the official release)
-├─ plugins\TITPFontFix.dll      font/UI plug-in (own work, MIT)
+├─ plugins\TITPFontFix.dll      font/UI plug-in (own work, MITNC-1.0)
 └─ docs\
    ├─ OFFICIAL_SUBMISSION.md    material for the developer
    ├─ TERMINOLOGY.md            glossary and translation conventions
@@ -161,7 +161,7 @@ If you find one, append the string as `English<TAB>Chinese` to `<game>\BepInEx\p
 
 - This project distributes **translation data, a font subset and a plug-in only** — no original game assets.
 - Font: Noto Sans SC (Google, SIL OFL 1.1) — see `data\fonts\OFL.txt`.
-- BepInEx: LGPL-2.1. Plug-in `TITPFontFix`: MIT.
+- BepInEx: LGPL-2.1. Plug-in `TITPFontFix`: MITNC-1.0.
 - *This Is the President* is © MyMottoMe. This is a free fan localization; please buy the game.
   If the developers would like to adopt this translation officially, the complete text data can be handed over
   free of charge (see `docs\OFFICIAL_SUBMISSION.md`).

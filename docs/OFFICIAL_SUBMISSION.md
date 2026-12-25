@@ -22,7 +22,7 @@
    因此无论玩家把游戏语言设成哪种，都会显示中文。最近一次构建实测：`translated 34081 strings across 1407 files`，
    命中 1481 个 TextAsset；同时把 15 个 legacy `Font` 资产的内嵌字体数据替换为
    Noto Sans SC 子集（SIL OFL 1.1，随包附带许可证）。
-2. **运行时字体与界面桥**（`TITPFontFix.dll`，BepInEx 插件，MIT）
+2. **运行时字体与界面桥**（`TITPFontFix.dll`，BepInEx 插件，MITNC-1.0）
    - 游戏 UI 的 900 多个文本组件使用 25 个 **Static** `TMP_FontAsset`，其中没有汉字字形，直接显示中文会变成方块。
      插件在启动时通过 TMP 官方 API `TMP_FontAsset.CreateFontAsset` 生成一张 4096×4096 的动态 CJK 图集
      （约 2700 字，覆盖全部译文用字），并注册为所有 TMP 字体资产的 fallback；对新出现的文本组件做一次网格刷新。
